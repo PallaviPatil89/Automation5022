@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-22T23:28:24 IST" name="Default suite" finished-at="2025-11-22T23:28:27 IST" duration-ms="3294">
+    <groups>
+    </groups>
+    <test started-at="2025-11-22T23:28:24 IST" name="Default test" finished-at="2025-11-22T23:28:27 IST" duration-ms="3294">
+      <class name="com.RestAPITest.GoRestPublicAPI">
+        <test-method signature="testGetNumberOfUsers()[pri:1, instance:com.RestAPITest.GoRestPublicAPI@7e07db1f]" started-at="2025-11-22T23:28:24 IST" name="testGetNumberOfUsers" finished-at="2025-11-22T23:28:25 IST" duration-ms="1684" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetNumberOfUsers -->
+        <test-method signature="testCreateNewUser()[pri:2, instance:com.RestAPITest.GoRestPublicAPI@7e07db1f]" started-at="2025-11-22T23:28:25 IST" name="testCreateNewUser" finished-at="2025-11-22T23:28:26 IST" duration-ms="395" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateNewUser -->
+        <test-method signature="testUpdateExistingUser()[pri:3, instance:com.RestAPITest.GoRestPublicAPI@7e07db1f]" started-at="2025-11-22T23:28:26 IST" name="testUpdateExistingUser" finished-at="2025-11-22T23:28:26 IST" depends-on-methods="com.RestAPITest.GoRestPublicAPI.testCreateNewUser" duration-ms="208" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdateExistingUser -->
+        <test-method signature="testDeleteExistingUser()[pri:4, instance:com.RestAPITest.GoRestPublicAPI@7e07db1f]" started-at="2025-11-22T23:28:26 IST" name="testDeleteExistingUser" finished-at="2025-11-22T23:28:26 IST" depends-on-methods="com.RestAPITest.GoRestPublicAPI.testCreateNewUser" duration-ms="183" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteExistingUser -->
+        <test-method signature="testGetAllPosts()[pri:5, instance:com.RestAPITest.GoRestPublicAPI@7e07db1f]" started-at="2025-11-22T23:28:26 IST" name="testGetAllPosts" finished-at="2025-11-22T23:28:26 IST" duration-ms="234" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetAllPosts -->
+        <test-method signature="testCreateNewPost()[pri:6, instance:com.RestAPITest.GoRestPublicAPI@7e07db1f]" started-at="2025-11-22T23:28:26 IST" name="testCreateNewPost" finished-at="2025-11-22T23:28:26 IST" depends-on-methods="com.RestAPITest.GoRestPublicAPI.testGetAllPosts" duration-ms="201" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateNewPost -->
+        <test-method signature="testUpdatePost()[pri:7, instance:com.RestAPITest.GoRestPublicAPI@7e07db1f]" started-at="2025-11-22T23:28:26 IST" name="testUpdatePost" finished-at="2025-11-22T23:28:27 IST" depends-on-methods="com.RestAPITest.GoRestPublicAPI.testCreateNewPost" duration-ms="172" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdatePost -->
+        <test-method signature="testDeletePost()[pri:8, instance:com.RestAPITest.GoRestPublicAPI@7e07db1f]" started-at="2025-11-22T23:28:27 IST" name="testDeletePost" finished-at="2025-11-22T23:28:27 IST" depends-on-methods="com.RestAPITest.GoRestPublicAPI.testCreateNewPost" duration-ms="165" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeletePost -->
+      </class> <!-- com.RestAPITest.GoRestPublicAPI -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
